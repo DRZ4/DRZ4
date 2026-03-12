@@ -1,0 +1,14 @@
+#include <stdio.h>
+
+//Abre la librerio/archivo
+
+int main(){
+
+    printf("Hello world\n\n")
+    printf("Hola mundo")
+
+//Muestra texto en terminal
+
+} //Esto finaliza "int"
+
+
